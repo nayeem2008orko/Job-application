@@ -1,0 +1,54 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width , initial-scale=1.0">
+        <link rel="stylesheet" href="{% static 'applications/styles.css' %}">
+    </head>
+    <body>
+        <div>
+            <form method="POST">
+                {% csrf_token %}
+                <fieldset id="pi">
+                    <legend>Personal Information</legend>
+                    <label for="Name">Name:</label>
+                    <input name="Name" type="text" placeholder="Enter your full name" required> <br>
+                    <label for="date-of-birth">Date of Birth:</label><br>
+                    <input name="date-of-birth" type="date" required> <br>
+                    <label for="religion">Religion:</label>
+                    <input name="religion" type="text" placeholder="Enter your religion (optional)"><br>
+                    <label for="nationality">Nationality:</label>
+                    <input name="nationality" type="text" placeholder="Enter your nationality" required>
+                </fieldset>
+                <fieldset id="acc">
+                    <legend>Academics</legend>
+                    <label for="HSC">High School CGPA:</label>
+                    <input name="HSC" type="number" step="0.1" min="2.5" max="5.0" required>
+                    <label for="HS-GRAD">High School Graduation Year:</label>
+                    <input name="HS-GRAD" type="number" min="2000" max="2020" required> <br>
+                    <label for="major">Major:</label>
+                    <input name="major" type="text" placeholder="Enter your Major" required>
+                    <label for="Gradyear">Graduation Year:</label>
+                    <input name="Gradyear" type="number" min="2000" max="2025" required>
+                </fieldset>
+                <fieldset id="contact">
+                    <legend>Contacts and Socials</legend>
+                    <label for="Email">Email:</label>
+                    <input name="Email" type="email" placeholder="Enter your email" required> <br>
+                    <label for="telephone">
+                        Telephone NO. :
+                    </label> <input type="tel" name="telephone" placeholder="Enter your telephone number"> <br>
+                    <label for="socials">Github:</label>
+                    <input type="text" name="socials" placeholder="Enter your Github User Name">
+                </fieldset>
+                <fieldset id="projects">
+                    <Legend>Project Description:</Legend>
+                    <p>We value Practical Knowledge the most so if you would like to add any relevent projects you have done:</p>
+                    <textarea name="projects" cols="20" rows="10" placeholder="Provide a link to your project as well"></textarea>
+                </fieldset>
+                <button type="submit">Submit Application</button>
+            </form>
+        </div>
+    </body>
+</html>

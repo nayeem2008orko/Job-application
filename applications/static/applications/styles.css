@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    background-image: url("https://i.pinimg.com/originals/61/f9/51/61f951ee6770732cba132c4b89c316b5.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100vw;
+    height: 100vh;
+}
+div{
+    width: fit-content;
+    padding: 30px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background : linear-gradient(to right , #91f373,#ffffff);
+    text-align: center;
+    box-shadow: 0 2px 12px;
+}
+fieldset{
+    background : linear-gradient(to left ,#74fef7,#ffffff)
+}
+p{
+    border: solid;
+    font-weight: bold;
+    text-decoration: underline;
+}
+#pi input{
+    margin-bottom: 10px;
+}
+#acc input{
+    margin-bottom: 10px;
+    margin-right: 5px
+}
+#contact input{
+    margin-bottom: 10px;
+}
+button{
+    padding: 10px;
+}
